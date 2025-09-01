@@ -1,0 +1,5 @@
+{
+  "name": "AI-Enhanced Polling App",
+  "description": "A modern polling application where users can create polls, vote, and view results. Features AI-powered poll generation to spark ideas.",
+  "requestFramePermissions": []
+}
